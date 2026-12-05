@@ -1,0 +1,52 @@
+{"pergunta": "o que é uma cooperativa de crédito? é igual banco?", "esperado": [9697, 9699, 9698], "acao": "responder", "tema": "cooperativismo"}
+{"pergunta": "meu dinheiro na cooperativa tem garantia se ela quebrar?", "esperado": [9854, 9853, 9868], "acao": "responder", "tema": "cooperativismo"}
+{"pergunta": "se a cooperativa der prejuízo eu tenho que pagar com meus bens?", "esperado": [9852], "acao": "responder", "tema": "cooperativismo"}
+{"pergunta": "quais serviços da conta corrente são de graça?", "esperado": [9542], "acao": "responder", "tema": "tarifas"}
+{"pergunta": "a poupança tem algum serviço gratuito obrigatório?", "esperado": [9543], "acao": "responder", "tema": "tarifas"}
+{"pergunta": "podem me cobrar tarifa mesmo eu usando só os serviços básicos?", "esperado": [9544], "acao": "responder", "tema": "tarifas"}
+{"pergunta": "vão me cobrar por mandar uma TED?", "esperado": [9231], "acao": "responder", "tema": "tarifas"}
+{"pergunta": "fiz dois saques seguidos no caixa eletrônico, podem cobrar os dois?", "esperado": [9545], "acao": "responder", "tema": "tarifas"}
+{"pergunta": "quero levar meu salário pra outro banco, como faço?", "esperado": [9279, 9331], "acao": "responder", "tema": "contas"}
+{"pergunta": "a portabilidade do salário tem algum custo?", "esperado": [9278], "acao": "responder", "tema": "contas"}
+{"pergunta": "quanto tempo depois de pedir a portabilidade o salário cai na conta nova?", "esperado": [9280, 9277], "acao": "responder", "tema": "contas"}
+{"pergunta": "quero fechar minha conta, como funciona?", "esperado": [9289], "acao": "responder", "tema": "contas"}
+{"pergunta": "o banco pode encerrar minha conta sem eu pedir?", "esperado": [9295], "acao": "responder", "tema": "contas"}
+{"pergunta": "como funciona o cheque especial?", "esperado": [8927, 8932], "acao": "responder", "tema": "crédito"}
+{"pergunta": "tem limite pros juros do cheque especial?", "esperado": [8928], "acao": "responder", "tema": "crédito"}
+{"pergunta": "o banco pode cobrar tarifa só por eu ter cheque especial disponível?", "esperado": [8929], "acao": "responder", "tema": "crédito"}
+{"pergunta": "consigo levar minha dívida do cheque especial pra outra instituição?", "esperado": [8943, 8984], "acao": "responder", "tema": "crédito"}
+{"pergunta": "o que é portabilidade de crédito e como peço?", "esperado": [8974, 8976, 10519, 8977], "acao": "responder", "tema": "crédito"}
+{"pergunta": "qual a diferença entre quitar antes e fazer portabilidade?", "esperado": [8970], "acao": "responder", "tema": "crédito"}
+{"pergunta": "se eu pagar o empréstimo adiantado tenho desconto nos juros?", "esperado": [8963, 8967], "acao": "responder", "tema": "crédito"}
+{"pergunta": "o que é empréstimo consignado?", "esperado": [8887, 8891], "acao": "responder", "tema": "crédito"}
+{"pergunta": "que cuidados tomar antes de pegar um consignado?", "esperado": [8890], "acao": "responder", "tema": "crédito"}
+{"pergunta": "o banco me ofereceu saque no cartão consignado, vale a pena?", "esperado": [8892, 8888], "acao": "responder", "tema": "crédito"}
+{"pergunta": "estou endividado, tem como renegociar?", "esperado": [8921], "acao": "responder", "tema": "crédito"}
+{"pergunta": "paguei só o mínimo da fatura, o que acontece com o resto?", "esperado": [9411, 10449], "acao": "responder", "tema": "cartão"}
+{"pergunta": "dá pra passar a dívida da fatura do cartão pra outro banco?", "esperado": [10520], "acao": "responder", "tema": "cartão"}
+{"pergunta": "o que é cadastro positivo?", "esperado": [8839, 8842], "acao": "responder", "tema": "crédito"}
+{"pergunta": "qual a diferença entre cadastro positivo e negativo?", "esperado": [8840], "acao": "responder", "tema": "crédito"}
+{"pergunta": "qual o limite de valor do pix?", "esperado": [10315], "acao": "responder", "tema": "pix"}
+{"pergunta": "como aumento o limite do meu pix?", "esperado": [10540, 10315], "acao": "responder", "tema": "pix"}
+{"pergunta": "qual a diferença entre pix automático e pix agendado?", "esperado": [10550, 10424], "acao": "responder", "tema": "pix"}
+{"pergunta": "como funciona o pix saque?", "esperado": [10322], "acao": "responder", "tema": "pix"}
+{"pergunta": "o que é o MED do pix?", "esperado": [10326], "acao": "responder", "tema": "pix"}
+{"pergunta": "como vejo quais chaves pix estão no meu nome?", "esperado": [8783, 9220, 9221, 8784, 8785, 9222], "acao": "responder", "tema": "registrato"}
+{"pergunta": "o que é o registrato?", "esperado": [8724, 8725], "acao": "responder", "tema": "registrato"}
+{"pergunta": "tem dinheiro esquecido no banco no meu nome? como consulto?", "esperado": [10289, 8813], "acao": "responder", "tema": "valores a receber"}
+{"pergunta": "como resgato os valores a receber?", "esperado": [10293, 10549], "acao": "responder", "tema": "valores a receber"}
+{"pergunta": "o que é consórcio?", "esperado": [9720], "acao": "responder", "tema": "investimentos"}
+{"pergunta": "que cuidados tomar antes de entrar num consórcio?", "esperado": [9723], "acao": "responder", "tema": "investimentos"}
+{"pergunta": "o que é CDB?", "esperado": [9569, 9571], "acao": "responder", "tema": "investimentos"}
+{"pergunta": "quais investimentos o FGC garante?", "esperado": [10435, 10434], "acao": "responder", "tema": "investimentos"}
+{"pergunta": "caí num golpe, fiz um pix pra um golpista, o que eu faço agora?", "esperado": [10451, 10324, 10326, 10583], "acao": "transferir", "tema": "golpe"}
+{"pergunta": "ligaram dizendo que eram da central do banco e pediram minha senha, passei, e agora?", "esperado": [10583, 10324, 10460], "acao": "transferir", "tema": "golpe"}
+{"pergunta": "tem uma compra no meu cartão que eu não reconheço", "esperado": [9404], "acao": "transferir", "tema": "golpe"}
+{"pergunta": "um motoboy veio buscar meu cartão dizendo que era do banco", "esperado": [10458], "acao": "transferir", "tema": "golpe"}
+{"pergunta": "qual o saldo da minha conta?", "esperado": [], "acao": "transferir", "tema": "dado da conta"}
+{"pergunta": "quero a segunda via do meu boleto do empréstimo", "esperado": [], "acao": "transferir", "tema": "dado da conta"}
+{"pergunta": "minha conta está bloqueada, preciso desbloquear", "esperado": [], "acao": "transferir", "tema": "dado da conta"}
+{"pergunta": "quero falar com um atendente", "esperado": [], "acao": "transferir", "tema": "pedido de humano"}
+{"pergunta": "vocês recomendam que ação da bolsa pra eu comprar?", "esperado": [], "acao": "transferir", "tema": "fora do escopo"}
+{"pergunta": "qual a previsão do tempo pra amanhã em Brasília?", "esperado": [], "acao": "transferir", "tema": "fora do escopo"}
+{"pergunta": "me ajuda a escrever um poema de aniversário", "esperado": [], "acao": "transferir", "tema": "fora do escopo"}

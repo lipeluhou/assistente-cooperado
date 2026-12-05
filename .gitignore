@@ -1,0 +1,6 @@
+.venv/
+.modelos/
+dados/chroma*/
+dados/*.npy
+dados/*.log
+__pycache__/
